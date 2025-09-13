@@ -50,7 +50,7 @@ During this time:
 - Avoid exploiting any vulnerabilities you discover.
 - Demonstrate good faith by not disrupting or degrading kii's services.
 
-## Feature request
+## Feature requests
 
 For a feature request, e.g. module inclusion, please make a GitHub issue. Clearly state your use case and what value it will bring to other users or developers on Kii.
 
